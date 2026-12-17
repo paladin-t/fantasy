@@ -109,18 +109,30 @@ FC | Language | Price & License | Platform (Editing; Playing) | Display | AI Dis
 
 ## Contributing
 
-* Ordered by: Alphabet
-* Language: Mean built-in language(s) for end users, not the language in which it was created
-* "NYOP": Name Your Own Price
-* "Pro $": Free/Open Source softwares with paid options for addition features
-* "AI Disclosure": A statement describing how AI was involved in the development of this software
+### Legend
 
-People find it difficult to search for this kind of software to play with, so the definition is relaxed for choosing available consoles. However, it's fairly simple to tell if one is **not** a fantasy console/computer:
+- **Order** - Entries are sorted alphabetically (case-insensitive)
+- **Language** - The built-in language(s) available to end users, not the language the software itself is written in
+- **NYOP** - Name your own price
+- **Pro $** - Free or open-source software that also offers a paid Pro tier
+- **AI Disclosure** - A short note on how AI was involved in developing the software: a one-line statement, or `-` if not applicable
 
-1. Hardware such as RaspberryPi and Gamebuino are not
-2. Emulators of real hardware (eg. NES, C64, DOSBox) are not
-3. Generic graphics libraries and game engines are not
-4. Programming IDEs and editors are not
-5. Minecraft is not
+### What belongs on this list?
 
-As things keep evolving, feel free to update this list, or correct any mistakes. Pull requests are welcome.
+The definition is deliberately loose, because this kind of software is hard to search for. Still, it is easy to tell when something does **not** belong here:
+
+1. Physical hardware (e.g. Raspberry Pi, Gamebuino) does not
+2. Emulators of real hardware (e.g. NES, C64, DOS) do not
+3. Generic graphics libraries and game engines do not
+4. Programming IDEs and editors do not
+5. Minecraft does not
+
+### How to contribute
+
+- Add entries to the right section (`Consoles and Computers`, `Jams and Experiments`, or `Others`) and keep the columns in the order shown in the header
+- Keep the table sorted alphabetically by name
+- Fill in every column
+- Check that the software is genuinely easy to obtain and install, none or few manual builds or dependency hunting for the end user
+- If you are unsure whether something belongs here, open an issue first
+
+Things keep evolving, so feel free to update the list or fix any mistakes. Pull requests are welcome.
